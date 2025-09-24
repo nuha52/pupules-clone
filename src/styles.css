@@ -1,0 +1,4 @@
+* { box-sizing: border-box; } /*border-box makes width/height include padding and border*/
+html,body,#app { height: 100%; margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color: black; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; } /*Visual hint that a button is clickable*/
